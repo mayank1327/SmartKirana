@@ -80,6 +80,22 @@ Know exact stock       Know exact stock
 
 ---
 
+## What's Next — From Business Management to Business Intelligence
+
+SmartKirana currently focuses on managing products, billing, purchases and inventory.
+
+The next goal is to help shop owners understand their business data and make better decisions.
+
+**Planned AI capabilities:**
+
+- Purchase recommendations based on sales and available stock.
+- Sales trends and product demand insights.
+- Identification of fast- and slow-moving products.
+- A conversational business assistant powered by Gemini.
+- Recommendations backed by business metrics calculated by the backend.
+
+**Status:** Proposed idea — not yet implemented.
+
 ## Architecture
 
 4-layer clean architecture with explicit Middleware and Model layers
