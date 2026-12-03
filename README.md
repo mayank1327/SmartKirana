@@ -24,7 +24,6 @@
 
 India's kirana supply chain has 6–7 levels. Level 5 — the wholesale + retail hybrid — is the most complex and the most underserved. These shops run 70% wholesale (selling to smaller retailers) and 30% retail (walk-in consumers), manage 200–500 products, operate with 2–3 people total, and earn ₹15,000–30,000 monthly profit. Too complex for pen-paper. Too small for enterprise software.
 
-**Our addressable market within Level 5:** ~70,000–1,00,000 shops that match all of: 200+ products, ₹5L+ monthly turnover, tech-comfortable owner aged 25–40, smartphone-first. Even 1% capture = 700–1,000 paying customers.
 
 **Every single day looks like this:**
 
@@ -476,22 +475,7 @@ smartkirana-backend/
 
 ---
 
-## Author
-
-**Mayank Mehta** — B.Tech ECE, UIT RGPV Bhopal
-
-I grew up watching my family run a Level 5 kirana — wholesale to local retailers by day, retail to walk-in customers in between. Stock was tracked in memory and on paper. Purchase orders were guesswork. Every month, money was leaking in ways no one could measure.
-
-SmartKirana started as a hackathon idea built from that reality. Every feature in this system — the non-blocking oversell, the MSP review workflow, the temporary product flow — traces back to an actual conversation I've had in that shop.
-
-- GitHub: [@mayank1327](https://github.com/mayank1327)
-- Email: mayankmehta1327@gmail.com
-- LinkedIn: [linkedin.com/in/mayank1327](https://linkedin.com/in/mayank1327)
-- Medium: [medium.com/@mayank1327](https://medium.com/@mayank1327)
-
----
-
 <div align="center">
 
-**For the Level 5 kirana owner managing 200-500 SKUs on paper, guessing purchase orders, and losing ₹ every month without knowing why.** 🇮🇳
+**For kirana owner managing 200-500 SKUs on paper, guessing purchase orders, and losing ₹ every month without knowing why.** 🇮🇳
 </div>
